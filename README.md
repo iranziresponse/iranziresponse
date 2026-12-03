@@ -1,8 +1,8 @@
 # Hey, I am Response
 
-I am a software engineering student at Makerere University, building practical products for student life and everyday work. My favorite place to start? The little frustrations people have started treating as normal.
+I am a software engineer in Kampala, studying at Makerere University. I measure software before I trust it, and I build practical products for student life and everyday work. My favorite place to start? The little frustrations people have started treating as normal.
 
-[Portfolio](https://iranzi.spriteteam.com) | [LinkedIn](https://www.linkedin.com/in/iranzi-response-428136382) | [Email](mailto:iranziresponse@gmail.com)
+[Portfolio](https://iranzi.spriteteam.com) | [LinkedIn](https://www.linkedin.com/in/response-iranzi-428136382) | [Email](mailto:iranziresponse@gmail.com)
 
 ## Orch: a calmer place for student life
 
@@ -20,11 +20,11 @@ AI and software launch at demo speed right now. Trust takes longer. The products
 
 - [VisitKla](https://github.com/iranziresponse/VisitKla): landmark directions and boda fare guidance for a defined part of Kampala.
 - [Lumela](https://github.com/iranziresponse/lumela): a community map for sharing and verifying local power status.
-- [Nuru](https://github.com/iranziresponse/Nuru): invoice and statement extraction with OCR, human review, and a candid look at the gap between synthetic tests and real receipts.
+- [Nuru](https://github.com/iranziresponse/nuru-extract): receipts, invoices and statements to Excel on your own machine. 393 of 450 fields exactly right on 150 held-out public receipts from Malaysia, with a benchmark you can rerun. Real invoices are not yet measured.
 - [studyBuddy](https://github.com/iranziresponse/studyBuddy): an AI study companion exploring tutoring, document analysis, and academic planning.
 
 ## What I use
 
 Most of my projects use Python, TypeScript, and JavaScript. I am learning to make better decisions about the complete product, from clear scope and useful interfaces to testing, safe defaults, and recovery when things go wrong.
 
-I am especially interested in practical AI, student tools, and software built for East African users. Find me on [LinkedIn](https://www.linkedin.com/in/iranzi-response-428136382), or take a look at [all my projects](https://github.com/iranziresponse).
+I am especially interested in practical AI, student tools, and software built for East African users. Find me on [LinkedIn](https://www.linkedin.com/in/response-iranzi-428136382), or take a look at [all my projects](https://github.com/iranziresponse).
