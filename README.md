@@ -1,4 +1,4 @@
-# Hey, I am Response
+# Hey, I am Response Iranzi
 
 I am a software engineer in Kampala, studying at Makerere University. I measure software before I trust it, and I build practical products for student life and everyday work. My favorite place to start? The little frustrations people have started treating as normal.
 
@@ -8,6 +8,7 @@ I am a software engineer in Kampala, studying at Makerere University. I measure 
 
 - **Inspect AI.** Reported a flaky wall-clock assertion in the traceback cache tests. The maintainers accepted the report and merged a deterministic test from another contributor. [Bug report](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7063) · [Merged fix](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7106)
 - **uutils coreutils.** Reproduced a `tail -f /dev/null` failure under SELinux, compared it with GNU coreutils 9.12, and wrote the initial Rust fix. The pull request is open and its latest CI run passed. [Reproduction](https://github.com/uutils/coreutils/issues/17250#issuecomment-7475248731) · [Pull request](https://github.com/uutils/coreutils/pull/17333)
+- **Rockcraft (Canonical).** Added an integration test for a long-build-path console script shebang case. The pull request is open. [Pull request](https://github.com/canonical/rockcraft/pull/1498)
 - **inspect-podman.** Wrote a reproduction on rootless Podman and verified that a proposed patch fixed a Compose-file collision and cleaned up both containers in the tested scenario. [Test results and script](https://github.com/VectorInstitute/inspect-podman/pull/129#issuecomment-7468942946)
 
 ## Orch: a calmer place for student life
